@@ -1,0 +1,3 @@
+[submodule "Spectroscopy/NIR_Challenges/Challenge2018"]
+	path = Spectroscopy/NIR_Challenges/Challenge2018
+	url = https://github.com/aderyck/Data.git
